@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kerjasama | Small Actions, Lasting Impact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18">
+  <style>
+    .coop-showcase-card {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #ffffff;
+      border: 2px solid #0f172a;
+      border-radius: 20px;
+      box-shadow: 5px 5px 0 #0f172a;
+      padding: 26px;
+      margin-bottom: 28px;
+    }
+    .coop-showcase-card:nth-of-type(4n+1) {
+      background-color: #ecfdf5;
+    }
+    .coop-showcase-card:nth-of-type(4n+2) {
+      background-color: #eff6ff;
+    }
+    .coop-showcase-card:nth-of-type(4n+3) {
+      background-color: #fff1f5;
+    }
+    .coop-showcase-card:nth-of-type(4n+4) {
+      background-color: #fefce8;
+    }
+    .coop-reverse {
+      flex-direction: row-reverse;
+    }
+    .coop-hover-box {
+      position: relative;
+      flex: 0 0 290px;
+      width: 290px;
+      height: 360px;
+      margin: 0 auto;
+      border-radius: 16px;
+      border: 2px solid #0f172a;
+      box-shadow: 4px 4px 0 #0f172a;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .coop-hover-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.35s ease, transform 0.45s ease;
+    }
+    .coop-hover-box img.hover-img {
+      opacity: 0;
+    }
+    .coop-hover-box:hover img.hover-img {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+    .coop-hover-box:hover img.base-img {
+      transform: scale(1.04);
+    }
+    .coop-hover-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid #0f172a;
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.74rem;
+      white-space: nowrap;
+      z-index: 2;
+    }
+    .coop-content {
+      flex: 1;
+      min-width: 280px;
+    }
+    .coop-content p {
+      margin-bottom: 10px;
+      line-height: 1.65;
+    }
+    .coop-content p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-banner">
+    <img src="headersdgs1.png" alt="Small Actions, Lasting Impact" class="header-img" onerror="this.style.display='none'; document.getElementById('fallbackBanner').style.display='block';">
+    <div class="fallback-banner" id="fallbackBanner">
+      <h1>Small Actions, Lasting Impact</h1>
+      <p>Kampanye SDG 12 &amp; SDG 7: Aksi Kecil untuk Bumi Berkelanjutan</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="nav-btn c-1">🏠 BERANDA</a></li>
+        <li class="nav-item"><a href="small-actions.html" class="nav-btn c-6">🌱 ACTIONS</a></li>
+        <li class="nav-item has-drop">
+          <a href="pembangunan.html" class="nav-btn c-2">🏗️ PEMBANGUNAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="pembangunan.html#jenis">JENIS-JENIS</a></li>
+            <li><a href="pembangunan.html#tujuan">TUJUAN</a></li>
+            <li><a href="pembangunan.html#ciri">MASA KE MASA</a></li>
+            <li><a href="pembangunan.html#indikator">INDIKATOR KEBERHASILAN</a></li>
+            <li><a href="pembangunan.html#dampak">DAMPAK</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="sdgs.html" class="nav-btn c-3">🌐 SDGS ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="sdgs.html#pilar">TIGA PILAR</a></li>
+            <li><a href="sdgs.html#tujuan-sdg">TUJUAN SDGS</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="analisis.html" class="nav-btn c-4">♻️ SDG 12 ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="analisis.html#sdg-pilihan">SDG 12</a></li>
+            <li><a href="analisis.html#permasalahan">PERMASALAHAN</a></li>
+            <li><a href="analisis.html#dampak-analisis">DAMPAK &amp; SOLUSI</a></li>
+            <li><a href="analisis.html#pancasila">PANCASILA</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="kerjasama.html" class="nav-btn c-5 active-nav">🤝 KERJASAMA ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="kerjasama.html#bilateral">BILATERAL</a></li>
+            <li><a href="kerjasama.html#regional">REGIONAL</a></li>
+            <li><a href="kerjasama.html#multilateral">MULTILATERAL</a></li>
+            <li><a href="kerjasama.html#internasional">INTERNASIONAL</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="ajakan.html" class="nav-btn c-6">📣 AJAKAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="ajakan.html#aksi-sdg">SDG 7</a></li>
+            <li><a href="ajakan.html#poster">POSTER</a></li>
+            <li><a href="ajakan.html#video">VIDEO</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="about.html" class="nav-btn c-7">👩‍🎓 ABOUT ME</a></li>
+        <li class="nav-item"><a href="sumber.html" class="nav-btn c-8">📚 SUMBER</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Bentuk Kerja Sama Indonesia</h2>
+    </div>
+
+    <div class="stack-list">
+
+      <div class="coop-showcase-card" id="bilateral">
+        <div class="coop-hover-box">
+          <img src="https://cdn.setneg.go.id/_multimedia/photo/20230927/0155presidenri.go.id-14122022221905-6399e9694c7c67.97659315.jpeg" alt="Kerja Sama Indonesia dan Jepang 1" class="base-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCzxVl8lhW978cCGf0YiSpRlreCrZdKuj0Ax3q40xrFsRPzzGIZ9p9NPp3&s=10" alt="Kerja Sama Indonesia dan Jepang 2" class="hover-img">
+          <span class="coop-hover-tag">Hover foto ✨</span>
+        </div>
+        <div class="coop-content">
+          <div class="coop-title-row">
+            <span class="coop-num-badge">1</span>
+            <h3>Kerja Sama Bilateral</h3>
+          </div>
+          <p>Kerja sama bilateral adalah kerja sama yang dilakukan oleh dua negara untuk mencapai tujuan atau kepentingan bersama dalam berbagai bidang seperti ekonomi, pendidikan, teknologi, dan lingkungan. Salah satu negara yang bekerja sama dengan Indonesia dalam mendukung SDG 12 adalah Jepang melalui pembaruan kesepakatan Memorandum of Cooperation on Environmental Cooperation pada Agustus 2022 yang mencakup bidang lingkungan, pengelolaan sampah, dan pengembangan ekonomi sirkular.</p>
+          <p>Dalam kerja sama ini Indonesia menjalin kesepakatan dengan Jepang untuk bertukar informasi mengenai kebijakan lingkungan, membahas teknologi pengolahan sampah, serta mempelajari pengalaman Jepang dalam pemilahan dan penanganan limbah. Melalui pengembangan sistem pengolahan sampah dan ekonomi sirkular yang mendorong penggunaan kembali maupun daur ulang bahan, kerja sama ini membantu mengurangi pencemaran lingkungan akibat kemasan plastik sekali pakai dan mendukung konsumsi serta produksi yang lebih bertanggung jawab.</p>
+        </div>
+      </div>
+
+      <div class="coop-showcase-card coop-reverse" id="regional">
+        <div class="coop-hover-box">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1xUrgQCZwJS5Ub-Uim4CfB99zI_FqWViZoPgaCFjWzHUTex_yc8KArjg&s=10" alt="Penanganan Sampah Laut ASEAN 1" class="base-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9yFhazgVQ-mARhuWgr6dPm_fURCkl1KDDodujcYu8TqMOd5Pc0bG47SA&s=10" class="hover-img">
+          <span class="coop-hover-tag">Hover foto ✨</span>
+        </div>
+        <div class="coop-content">
+          <div class="coop-title-row">
+            <span class="coop-num-badge">2</span>
+            <h3>Kerja Sama Regional</h3>
+          </div>
+          <p>Kerja sama regional adalah bentuk kerja sama internasional yang melibatkan lebih dari dua negara di suatu kawasan atau wilayah geografis yang berdekatan untuk mencapai tujuan bersama di bidang ekonomi, sosial, dan lingkungan. Di kawasan Asia Tenggara, organisasi regional ASEAN pada 28 Mei 2021 meluncurkan ASEAN Regional Action Plan for Combating Marine Debris 2021–2025 yang melibatkan sepuluh negara anggota ASEAN yaitu Indonesia, Malaysia, Singapura, Thailand, Filipina, Vietnam, Brunei Darussalam, Kamboja, Laos, dan Myanmar.</p>
+          <p>Indonesia berperan aktif sebagai negara anggota ASEAN dengan menjalankan upaya pengurangan sampah melalui kebijakan nasional serta berpartisipasi dalam pertukaran pengetahuan antarnegara anggota untuk mencegah sampah plastik terbawa arus laut lintas negara. Program ini menghasilkan pedoman bersama dalam memperbaiki kebijakan pengelolaan sampah dan mengurangi limbah plastik sehingga mendukung tercapainya SDG 12.</p>
+        </div>
+      </div>
+
+      <div class="coop-showcase-card" id="multilateral">
+        <div class="coop-hover-box">
+          <img src="https://img.antarafoto.com/cache/1200x853/2010/02/24/pembukaan-konfrensi-unep-20g3-dom.jpg" alt="Perundingan Pengurangan Plastik Global UNEP 1" class="base-img">
+          <img src="https://aliansizerowaste.id/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-23-at-15.52.16-1-750x375.jpeg" alt="Perundingan Pengurangan Plastik Global UNEP 2" class="hover-img">
+          <span class="coop-hover-tag">Hover foto ✨</span>
+        </div>
+        <div class="coop-content">
+          <div class="coop-title-row">
+            <span class="coop-num-badge">3</span>
+            <h3>Kerja Sama Multilateral</h3>
+          </div>
+          <p>Kerja sama multilateral adalah kerja sama yang melibatkan banyak negara untuk membahas dan mengatasi permasalahan bersama melalui organisasi atau forum internasional. Indonesia berpartisipasi dalam perundingan perjanjian global mengenai pencemaran plastik melalui Intergovernmental Negotiating Committee (INC) yang difasilitasi oleh badan PBB United Nations Environment Programme (UNEP).</p>
+          <p>Dalam forum perundingan tersebut Indonesia menyampaikan pandangan mengenai cara menangani pencemaran plastik serta pentingnya aturan internasional yang adil dan dapat diterapkan sesuai kemampuan negara berkembang. Kerja sama ini mendukung SDG 12 karena membahas pengelolaan plastik secara bertanggung jawab mulai dari tahap produksi, penggunaan, hingga pembuangan agar pencemaran lingkungan dapat dikurangi secara menyeluruh.</p>
+        </div>
+      </div>
+
+      <div class="coop-showcase-card coop-reverse" id="internasional">
+        <div class="coop-hover-box">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4x5E3awnIWbdfixbPHY1VlQu_iYt9eedOlr0gc7RfKW_jp4wuwUAuifFw&s=10" alt="Kemitraan Global NPAP Indonesia 1" class="base-img">
+          <img src="https://assets.weforum.org/sites/a0e68000000GzkyAAC/X20RZZlGVy4.jpg" alt="Kemitraan Global NPAP Indonesia 2" class="hover-img">
+          <span class="coop-hover-tag">Hover foto ✨</span>
+        </div>
+        <div class="coop-content">
+          <div class="coop-title-row">
+            <span class="coop-num-badge">4</span>
+            <h3>Kerja Sama Internasional</h3>
+          </div>
+          <p>Kerja sama internasional adalah hubungan dan kerja sama antara negara atau organisasi dari berbagai negara untuk mencapai tujuan bersama di berbagai bidang. Pada tahun 2019 Indonesia menjadi negara pertama yang bergabung dalam Global Plastic Action Partnership (GPAP) yang didukung World Economic Forum dan membentuk National Plastic Action Partnership (NPAP) Indonesia bersama pemerintah, perusahaan, organisasi lingkungan, peneliti, dan kelompok masyarakat.</p>
+          <p>Melalui NPAP Indonesia menyusun rencana tindakan bersama yang mencakup pengurangan penggunaan plastik yang tidak diperlukan, peningkatan pengumpulan sampah, dan pengembangan daur ulang. Program ini memberikan manfaat lingkungan yang lebih bersih sekaligus mendukung SDG 12 dengan mendorong perusahaan dan masyarakat mengurangi limbah dari kegiatan produksi serta konsumsi sehari-hari.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p style="font-family: 'Fredoka', sans-serif; font-size: 1.15rem;">🌊 Small Actions, Lasting Impact • Website IL Kecil🤩</p>
+    <p style="font-size: 0.88rem;">Dibuat oleh Josephine Amadea Olyviardy 91/20</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Small Actions | Small Actions, Lasting Impact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18">
+  <style>
+    .scroll-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .scroll-hint {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #334155;
+      margin: 0;
+    }
+    .scroll-btns {
+      display: flex;
+      gap: 10px;
+    }
+    .scroll-btn {
+      background: #ffd166;
+      border: 2px solid #0f172a;
+      border-radius: 12px;
+      box-shadow: 3px 3px 0 #0f172a;
+      padding: 6px 14px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .scroll-btn:hover {
+      transform: translate(-1px, -2px);
+      box-shadow: 4px 5px 0 #0f172a;
+    }
+    .scroll-btn:active {
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 #0f172a;
+    }
+    .actions-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 8px 4px 18px 4px;
+      margin-bottom: 28px;
+    }
+    .actions-track::-webkit-scrollbar {
+      height: 10px;
+    }
+    .actions-track::-webkit-scrollbar-track {
+      background: #e2e8f0;
+      border-radius: 999px;
+      border: 1.5px solid #0f172a;
+    }
+    .actions-track::-webkit-scrollbar-thumb {
+      background: #fbcfe8;
+      border-radius: 999px;
+      border: 1.5px solid #0f172a;
+    }
+    .action-slide-card {
+      flex: 0 0 290px;
+      scroll-snap-align: start;
+      border: 2px solid #0f172a;
+      border-radius: 20px;
+      box-shadow: 5px 5px 0 #0f172a;
+      padding: 24px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .action-slide-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 7px 9px 0 #0f172a;
+    }
+    .action-slide-card:nth-child(5n+1) { background-color: #ecfdf5; }
+    .action-slide-card:nth-child(5n+2) { background-color: #eff6ff; }
+    .action-slide-card:nth-child(5n+3) { background-color: #fff1f5; }
+    .action-slide-card:nth-child(5n+4) { background-color: #fefce8; }
+    .action-slide-card:nth-child(5n+5) { background-color: #f3e8ff; }
+    .action-emoji {
+      font-size: 2.1rem;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .action-slide-card h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.12rem;
+    }
+    .action-slide-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.62;
+    }
+    .bridge-box {
+      background-color: #e0f2fe;
+      border: 2px solid #0f172a;
+      border-radius: 20px;
+      box-shadow: 5px 5px 0 #0f172a;
+      padding: 26px;
+    }
+    .bridge-box p {
+      margin-bottom: 10px;
+      line-height: 1.65;
+    }
+    .bridge-box p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-banner">
+    <img src="headersdgs1.png" alt="Small Actions, Lasting Impact" class="header-img" onerror="this.style.display='none'; document.getElementById('fallbackBanner').style.display='block';">
+    <div class="fallback-banner" id="fallbackBanner">
+      <h1>Small Actions, Lasting Impact</h1>
+      <p>Kampanye SDG 12 &amp; SDG 7: Aksi Kecil untuk Bumi Berkelanjutan</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="nav-btn c-1">🏠 BERANDA</a></li>
+        <li class="nav-item"><a href="small-actions.html" class="nav-btn c-6">🌱 ACTIONS</a></li>
+        <li class="nav-item has-drop">
+          <a href="pembangunan.html" class="nav-btn c-2">🏗️ PEMBANGUNAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="pembangunan.html#jenis">JENIS-JENIS</a></li>
+            <li><a href="pembangunan.html#tujuan">TUJUAN</a></li>
+            <li><a href="pembangunan.html#ciri">CIRI-CIRI</a></li>
+            <li><a href="pembangunan.html#indikator">INDIKATOR KEBERHASILAN</a></li>
+            <li><a href="pembangunan.html#dampak">DAMPAK</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="sdgs.html" class="nav-btn c-3">🌐 SDGS ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="sdgs.html#pilar">TIGA PILAR</a></li>
+            <li><a href="sdgs.html#tujuan-sdg">TUJUAN SDGS</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="analisis.html" class="nav-btn c-4">♻️ SDG 12 ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="analisis.html#sdg-pilihan">SDG 12</a></li>
+            <li><a href="analisis.html#permasalahan">PERMASALAHAN</a></li>
+            <li><a href="analisis.html#dampak-analisis">DAMPAK &amp; SOLUSI</a></li>
+            <li><a href="analisis.html#pancasila">PANCASILA</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="kerjasama.html" class="nav-btn c-5">🤝 KERJASAMA ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="kerjasama.html#bilateral">BILATERAL</a></li>
+            <li><a href="kerjasama.html#regional">REGIONAL</a></li>
+            <li><a href="kerjasama.html#multilateral">MULTILATERAL</a></li>
+            <li><a href="kerjasama.html#internasional">INTERNASIONAL</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="ajakan.html" class="nav-btn c-6">📣 AJAKAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="ajakan.html#aksi-sdg">SDGs 12 &amp; 7</a></li>
+            <li><a href="ajakan.html#poster">POSTER</a></li>
+            <li><a href="ajakan.html#video">VIDEO</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="about.html" class="nav-btn c-7">👩‍🎓 ABOUT ME</a></li>
+        <li class="nav-item"><a href="sumber.html" class="nav-btn c-8">📚 SUMBER</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Small Actions, Lasting Impact</h2>
+    </div>
+
+    <div class="scroll-controls">
+      <p class="scroll-hint">Geser ke kanan untuk melihat berbagai aksi nyata sehari-hari 👉</p>
+      <div class="scroll-btns">
+        <button type="button" class="scroll-btn" onclick="geserActions(-310)">◀ Geser Kiri</button>
+        <button type="button" class="scroll-btn" onclick="geserActions(310)">Geser Kanan ▶</button>
+      </div>
+    </div>
+
+    <div class="actions-track" id="actionsTrack">
+      <div class="action-slide-card">
+        <span class="action-emoji">🥤</span>
+        <h3>1. Bawa Tumbler &amp; Wadah Sendiri</h3>
+        <p>Membiasakan membawa botol minum dan wadah makanan sendiri saat bepergian ke mal, sekolah, atau tempat makan agar tidak terus bergantung pada kemasan plastik sekali pakai.</p>
+      </div>
+
+      <div class="action-slide-card">
+        <span class="action-emoji">🛍️</span>
+        <h3>2. Pakai Tas Belanja Kain</h3>
+        <p>Mengganti kantong plastik sekali pakai saat berbelanja dengan tas kain yang dapat digunakan berulang kali sehingga jumlah timbulan sampah plastik di lingkungan berkurang.</p>
+      </div>
+
+      <div class="action-slide-card">
+        <span class="action-emoji">♻️</span>
+        <h3>3. Pilah &amp; Manfaatkan Ulang Plastik</h3>
+        <p>Mengumpulkan sampah plastik yang masih bersih dan layak pakai untuk diolah kembali menjadi barang berguna agar tidak langsung dibuang dan mencemari tanah maupun perairan.</p>
+      </div>
+
+      <div class="action-slide-card">
+        <span class="action-emoji">💡</span>
+        <h3>4. Hemat Energi Listrik Harian</h3>
+        <p>Mematikan lampu, pendingin ruangan, dan perangkat elektronik saat tidak diperlukan sebagai bentuk penerapan konsumsi energi yang efisien dan mendukung transisi energi bersih SDG 7.</p>
+      </div>
+
+      <div class="action-slide-card">
+        <span class="action-emoji">📱</span>
+        <h3>5. Kampanye &amp; Ajak Orang Terdekat</h3>
+        <p>Membagikan poster digital edukatif di media sosial serta mengajak keluarga dan teman-teman secara perlahan untuk mulai membiasakan gaya hidup minim sampah setiap hari.</p>
+      </div>
+    </div>
+
+    <div class="bridge-box">
+      <h3 style="margin-top: 0;">Dari Aksi Kecil Kita ke Dampak Global 🌍</h3>
+      <p>Perubahan besar dapat dimulai dari tindakan kecil yang dilakukan secara konsisten dalam kehidupan sehari-hari. Upaya kerja sama internasional yang dilakukan Indonesia bersama Jepang, ASEAN, UNEP, dan NPAP akan berjalan jauh lebih efektif ketika setiap individu ikut bertanggung jawab atas sampah dan konsumsi hariannya sendiri.</p>
+      <p>Melalui kebiasaan sederhana yang terus dijaga bersama keluarga dan lingkungan sekitar, kita ikut membantu menjaga kebersihan bumi agar generasi sekarang maupun generasi mendatang tetap dapat menikmati lingkungan yang sehat dan berkelanjutan.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p style="font-family: 'Fredoka', sans-serif; font-size: 1.15rem;">🌊 Small Actions, Lasting Impact • Website IL Kecil🤩</p>
+    <p style="font-size: 0.88rem;">Dibuat oleh Josephine Amadea Olyviardy 91/20</p>
+  </footer>
+
+  <script>
+    function geserActions(jarak) {
+      document.getElementById('actionsTrack').scrollBy({
+        left: jarak,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+</body>
+</html>

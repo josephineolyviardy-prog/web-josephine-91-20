@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Small Actions, Lasting Impact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18">
+  <style>
+    .foto-box {
+      position: relative;
+      width: 270px;
+      height: 350px;
+      border-radius: 16px;
+      border: 2px solid #0f172a;
+      box-shadow: 4px 4px 0 #0f172a;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .foto-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: opacity 0.3s ease;
+    }
+    .foto-box img.hover-img,
+    .foto-box img.click-img {
+      opacity: 0;
+    }
+    .foto-box:hover img.hover-img {
+      opacity: 1;
+    }
+    .foto-box.is-clicked img.click-img {
+      opacity: 1 !important;
+    }
+    .bio-line {
+      margin-bottom: 4px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      cursor: default;
+    }
+    .bio-line:hover {
+      background-color: #fbcfe8;
+      transform: translateX(6px);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-banner">
+    <img src="headersdgs1.png" alt="Small Actions, Lasting Impact" class="header-img" onerror="this.style.display='none'; document.getElementById('fallbackBanner').style.display='block';">
+    <div class="fallback-banner" id="fallbackBanner">
+      <h1>Small Actions, Lasting Impact</h1>
+      <p>Kampanye SDG 12 &amp; SDG 7: Aksi Kecil untuk Bumi Berkelanjutan</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="nav-btn c-1">🏠 BERANDA</a></li>
+        <li class="nav-item"><a href="small-actions.html" class="nav-btn c-6">🌱 ACTIONS</a></li>
+        <li class="nav-item has-drop">
+          <a href="pembangunan.html" class="nav-btn c-2">🏗️ PEMBANGUNAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="pembangunan.html#jenis">JENIS-JENIS</a></li>
+            <li><a href="pembangunan.html#tujuan">TUJUAN</a></li>
+            <li><a href="pembangunan.html#ciri">CIRI-CIRI MASA KE MASA</a></li>
+            <li><a href="pembangunan.html#indikator">INDIKATOR KEBERHASILAN</a></li>
+            <li><a href="pembangunan.html#dampak">DAMPAK</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="sdgs.html" class="nav-btn c-3">🌐 SDGS ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="sdgs.html#pilar">TIGA PILAR</a></li>
+            <li><a href="sdgs.html#tujuan-sdg">TUJUAN SDGS</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="analisis.html" class="nav-btn c-4">♻️ SDG 12 ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="analisis.html#sdg-pilihan">TENTANG SDG 12</a></li>
+            <li><a href="analisis.html#permasalahan">PERMASALAHAN</a></li>
+            <li><a href="analisis.html#dampak-analisis">DAMPAK &amp; SOLUSI</a></li>
+            <li><a href="analisis.html#pancasila">NILAI PANCASILA</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="kerjasama.html" class="nav-btn c-5">🤝 KERJASAMA ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="kerjasama.html#bilateral">BILATERAL</a></li>
+            <li><a href="kerjasama.html#regional">REGIONAL</a></li>
+            <li><a href="kerjasama.html#multilateral">MULTILATERAL</a></li>
+            <li><a href="kerjasama.html#internasional">INTERNASIONAL</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <a href="ajakan.html" class="nav-btn c-6">📣 AJAKAN ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="ajakan.html#aksi-sdg">SDG 7</a></li>
+            <li><a href="ajakan.html#poster">POSTER</a></li>
+            <li><a href="ajakan.html#video">VIDEO</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="about.html" class="nav-btn c-7 active-nav">👩‍🎓 ABOUT ME</a></li>
+        <li class="nav-item"><a href="sumber.html" class="nav-btn c-8">📚 SUMBER</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="section-stack">
+
+      <section class="section-block" id="profil">
+        <div class="sec-head">
+          <h2 class="sec-title">Biodata Diri</h2>
+        </div>
+
+        <div class="card" style="background-color: #fff1f5; display: flex; gap: 32px; align-items: center; flex-wrap: wrap;">
+          <div style="flex: 0 0 270px; margin: 0 auto; text-align: center;">
+            <div class="foto-box" onclick="this.classList.toggle('is-clicked')" title="Klik foto untuk melihat foto kecil">
+              <img src="josephinebesar2.jpg" alt="Foto Josephine" class="base-img">
+              <img src="josephinebesar1.jpg" alt="Foto Josephine Hover" class="hover-img">
+              <img src="josephine kecil.jpg" alt="Foto Kecil Josephine" class="click-img">
+            </div>
+            <p style="font-size: 0.78rem; color: var(--muted); margin-top: 8px; margin-bottom: 0;">Hover atau klik foto</p>
+          </div>
+
+          <div style="flex: 1; min-width: 260px;">
+            <h3 style="margin-bottom: 10px; padding-left: 12px;">Halo! Selamat Datang 👋</h3>
+            <p class="bio-line"><strong>Nama Lengkap :</strong> Josephine Amadea Olyviardy</p>
+            <p class="bio-line"><strong>Kelas / No. Absen :</strong> 91 / 20</p>
+            <p class="bio-line"><strong>Sekolah :</strong> SMP Santa Ursula Jakarta</p>
+            <p class="bio-line"><strong>Alamat :</strong> Kelapa Gading, Jakarta Utara</p>
+            <p class="bio-line"><strong>Email :</strong> josephine_10057@smp.santaursulajakarta.sch.id</p>
+            <p class="bio-line"><strong>Hobi :</strong> Bernyanyi dan bermain gitar</p>
+            <p class="bio-line"><strong>Motto :</strong> Do your best and let God do the rest</p>
+            <p class="bio-line" style="margin-bottom: 0;"><strong>Pesan :</strong> Always live in the present</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="tujuan-web">
+        <div class="sec-head">
+          <h2 class="sec-title">Tujuan Pembuatan Website</h2>
+        </div>
+
+        <div class="card" style="background-color: #f0fdf4;">
+          <h3>Mengapa Website Ini Dibuat?</h3>
+          <p>Website <strong>Small Actions, Lasting Impact</strong> dibuat sebagai tugas proyek pembelajaran terpadu (IL Kecil) kelas 9 untuk merangkum materi pembangunan nasional serta penerapan Tujuan Pembangunan Berkelanjutan (SDGs).</p>
+          <p>Selain sebagai media belajar website ini juga mengajak teman-teman pelajar untuk mulai menerapkan <strong>SDG 12</strong> dan <strong>SDG 7</strong> lewat langkah sederhana di rumah maupun sekolah seperti mengurangi plastik sekali pakai dan menghemat penggunaan listrik.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p style="font-family: 'Fredoka', sans-serif; font-size: 1.15rem;">🌊 Small Actions, Lasting Impact • Website IL Kecil🤩</p>
+    <p style="font-size: 0.88rem;">Dibuat oleh Josephine Amadea Olyviardy 91/20</p>
+  </footer>
+</body>
+</html>
